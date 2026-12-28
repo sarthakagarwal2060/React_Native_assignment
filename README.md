@@ -151,6 +151,16 @@ npx expo export --platform web
 
 ---
 
+## Screenshots
+
+Captured at mobile viewport (`390×844`) against the live Supabase dev project (no credentials or personal data shown):
+
+| Home (live categories) | Stationery + Stepper + Cart Bar | Cart Screen (derived totals) | Sign In / Sign Up |
+| --- | --- | --- | --- |
+| ![Home](evidence/screenshots/01-home.png) | ![Cart Bar](evidence/screenshots/03-cart-bar-and-stepper.png) | ![Cart](evidence/screenshots/04-cart-screen.png) | ![Sign In](evidence/screenshots/07-signup.png) |
+
+Additional captures: [02-category-stationery.png](evidence/screenshots/02-category-stationery.png), [05-category-empty.png](evidence/screenshots/05-category-empty.png), [06-category-invalid.png](evidence/screenshots/06-category-invalid.png).
+
 ## Test Scenarios & Current Limitations
 
 | Scenario | Expected behavior | Observed result |
